@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-brand-cream font-body text-brand-charcoal antialiased;
+}
+
+::selection {
+  @apply bg-brand-red text-white;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #171412;
+}
+::-webkit-scrollbar-thumb {
+  background: #c8102e;
+  border-radius: 999px;
+}
+
+@layer utilities {
+  .text-outline {
+    -webkit-text-stroke: 2px rgba(255, 247, 236, 0.14);
+    color: transparent;
+  }
+  .text-outline-dark {
+    -webkit-text-stroke: 2px rgba(23, 20, 18, 0.12);
+    color: transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
